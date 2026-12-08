@@ -18,7 +18,7 @@ Although each Stronghold offers different challenges, enemies, and mechanics, th
 
 
 ## Included Biomes
-The vanilla Stronghold no longer spawns at all, instead replaced with eight biome-specific variants, covering all vanilla biomes.
+The vanilla Stronghold no longer spawns at all, instead replaced with eight biome-specific variants, covering all vanilla biomes, plus a rare ninth variant that can generate in any Overworld biome.
 
 <details>
   <summary>Biome Strongholds</summary>
@@ -179,6 +179,32 @@ The vanilla Stronghold no longer spawns at all, instead replaced with eight biom
     - Reduced Scale, Health, and Attack Damage
     - Attack as though enchanted with Zombifying
     - Have a chance to drop Enchanted Books of Zombifying
+
+### Nether Stronghold
+- Has a 10% chance to spawn instead of any other Stronghold type, in any Overworld biome. This means that roughly 12-13 of the Strongholds in a world will be Nether Strongholds
+- Generates in two variants: Fortress and Bastion.
+  - Fortress Strongholds are made primarily of assorted Nether Bricks, Cinnabar Bricks, and Netherrack, have Weeping Vines hanging from the ceiling, and feature Wither Skeletons as their Melee mob
+  - Bastion Strongholds are made primarily of assorted Blackstone blocks and Sulfur Bricks, have Iron Chains hanging from the ceiling, and feature Piglin Brutes as their Melee mob
+  - The construction and layout of these two variants is identical, just like the Forest Strongholds
+- Consist of "destination complexes" that may not necessarily look like a collection of distinct rooms and hallways, or a single large room or hall. These adjoin to other complexes or to rooms outside of the complexes, on the way to (and from) the End Portal room
+- There are occasional hazards in the form of Magma Block, Soul Sand, Soul Fire, or Lava floors, as well as Infectious Fungi, which apply progressively stronger debuffs to enemies that remain in range
+- The End Portal is in the middle of the Stronghold rather than the end
+  - The End Portal Frames are trapped by magical Magma Blocks, preventing the player from inserting Eyes of Ender in them. You will need to search the Nether Stronghold for Barrier Flames, and extinguish the fires to unlock them
+  - There are exactly as many Barrier Flames spread throughout the Nether Stronghold as there are unfilled End Portal Frames. They can appear in most room types, but some may be hidden
+- Trial Spawners and Vaults have a chance to eject Enchanted Books of Gilding, an enchantment for Golden tools, weapons, and armor that improves their overall efficacy and durability
+- Trial Spawners spawn the folloing mobs:
+  - Piglin Brutes
+    - Only in Bastion Variants
+    - Have reduced Health and Attack Damage
+    - Piglin Brutes spawned from Ominous Trail Spawners have a 50% chance to be armed with Golden Weapons enchanted with Gilding
+  - Wither Skeletons
+    - Only in Fortress Variants
+  - Magma Cubes
+  - Zoglins
+    - Have reduced Health
+  - Blazes
+    - Increased Health
+    - Have a chance to drop Enchanted Books of Gilding
  
 </details>
 
